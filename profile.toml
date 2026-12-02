@@ -1,0 +1,77 @@
+# =============================================================================
+# Dados do perfil -- ÚNICA fonte de conteúdo do GIF do terminal (lido pelo main.py)
+#
+# Para atualizar o perfil, edite apenas este arquivo e faça commit.
+# O workflow "Update terminal GIF" regenera o GIF e o README automaticamente.
+#
+# Dicas:
+#   - Aspas duplas "..." em todo texto.
+#   - Cada tela do terminal comporta poucas linhas; seja objetivo.
+#   - [[experience.items]] repete o bloco, um por experiência (mais recente primeiro).
+# =============================================================================
+
+# --- Dados pessoais ----------------------------------------------------------
+[person]
+username = "victorflipe"                  # login do GitHub (usado no "login:")
+name = "Victor Felipe"
+company = "Victor Felipe Softwares Inc."  # aparece na tela de boot (BIOS)
+greeting = "Hello, nice to meet you! I'm Victor Felipe."
+
+# Linhas do "neofetch": rótulo -> valor
+[person.info]
+OS = "Windows 11, Linux"
+Host = "Montes Claros - MG"
+Kernel = "Software Engineer"
+Uptime = "7+ years shipping code"
+IDE = "VS Code, Cursor"
+Stack = "Python, JavaScript, PHP"
+
+# --- Contato -----------------------------------------------------------------
+[contact]
+Email = "victorf.roliver@gmail.com"
+LinkedIn = "victorflipe"
+
+# --- Experiência profissional ------------------------------------------------
+# Se não houver nenhum [[experience.items]], a tela de experiência é omitida.
+[experience]
+command = "cat experience.txt"   # comando "digitado" no terminal
+per_screen = 3                   # quantas experiências por tela do GIF
+
+# Exemplo (descomente e preencha; copie o bloco para adicionar mais):
+#
+# [[experience.items]]
+# company = "Nome da Empresa"
+# role = "Software Engineer"
+# period = "2022 - atual"
+# highlights = [                 # opcional; use no máximo 1 ou 2 itens curtos
+#   "Principal entrega ou responsabilidade",
+# ]
+
+# --- Tecnologias -------------------------------------------------------------
+[technologies]
+command = "which technologies"
+
+# Cada bloco vira uma seção na tela, na ordem em que aparece aqui.
+[[technologies.groups]]
+title = "Languages"
+items = ["JavaScript", "TypeScript", "Python", "PHP"]
+
+[[technologies.groups]]
+title = "Frameworks/Libs"
+items = ["React", "Vue.js", "FastAPI", "Laravel", "Next.js", "Flask"]
+
+[[technologies.groups]]
+title = "Databases"
+items = ["MySQL", "PostgreSQL", "SQLServer"]
+
+[[technologies.groups]]
+title = "Cloud e Tools"
+items = ["GCP", "Node.js", "Git", "VS Code", "Cursor"]
+
+[[technologies.groups]]
+title = "Automation and Platforms"
+items = ["GitHub Actions", "Azure Boards", "Trello", "Power Platform", "Selenium", "SAP", "Pipefy"]
+
+# --- Mensagem final ----------------------------------------------------------
+[outro]
+message = "Thanks for stopping by! :)"

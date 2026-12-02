@@ -28,9 +28,6 @@ jobs:
 
       - name: Generate GIF
         run: python main.py
-        env:
-          GIFOS_GENERAL_COLOR_SCHEME: "everblush"
-          GIFOS_GENERAL_USER_NAME: "victorflipe"
 
       - name: Commit GIF
         run: |
